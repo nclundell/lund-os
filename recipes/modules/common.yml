@@ -54,6 +54,7 @@ modules:
         - opus-tools
         - p7zip
         - papirus-icon-theme
+        - podman-compose
         - procps-ng
         - steam-devices
         - unrar

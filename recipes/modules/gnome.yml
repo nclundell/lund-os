@@ -21,7 +21,7 @@ modules:
       - 3193 # Blur My Shell
       - 1160 # Dash to Panel
       - 3843 # Just Perfection
-      - 6099 # PaperWM
+      # - 6099 # PaperWM
       - 1460 # Vitals
       - 5470 # Weather O'Clock
       - 4228 # Wireless HID
