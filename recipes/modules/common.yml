@@ -43,6 +43,7 @@ modules:
         - cd-discid
         - curl
         - ddrescue
+        - docker
         - file
         - flac
         - git
